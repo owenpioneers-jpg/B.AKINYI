@@ -3754,3 +3754,8 @@ section {
   .impact-band__stats { grid-template-columns: repeat(2, 1fr); }
   .testimonials-grid { grid-template-columns: 1fr; }
 }
+
+/* Font Awesome icon visibility */
+.fa-solid {
+  color: #000000 !important;
+}
